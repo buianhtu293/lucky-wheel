@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucky Wheel</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>🎡 Lucky Wheel</h1>
+        <div class="content">
+            <div id="wheel-wrapper">
+                <div id="wheel-container">
+                    <canvas id="wheel" width="400" height="400"></canvas>
+                    <div id="pointer" aria-hidden="true"></div>
+                    <button id="spin-btn" aria-label="Spin the wheel">SPIN</button>
+                </div>
+            </div>
+            <div id="controls">
+                <div id="participant-input">
+                    <input type="text" id="name-input" placeholder="Enter participant name" aria-label="Participant name" />
+                    <button id="add-btn">Add Participant</button>
+                </div>
+                <ul class="participant-list" id="participant-list"></ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- modal structure -->
+    <div class="modal-backdrop" id="result-modal" aria-modal="true" role="dialog" aria-labelledby="result-text">
+        <div class="modal">
+            <h2 id="result-text"></h2>
+            <button id="keep-btn">Keep</button>
+            <button id="remove-btn">Remove</button>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
